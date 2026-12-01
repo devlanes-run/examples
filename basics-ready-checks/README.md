@@ -85,6 +85,6 @@ On Windows, add `--ssl-revoke-best-effort` to the `curl` commands.
 
 ## Docs
 
-- [Service patterns: frontend and API](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#frontend-and-api), on the `http` check, its `host` and `User-Agent: devlanes-ready`
-- [Config reference: services](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#services), every `ready` and `hosts` key
-- [Lane lifecycle: editing the project file](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#editing-the-project-file), on `devlanes reload`
+- [Wait until a service is ready](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/ready-checks.md), on the `http` check and its `host`
+- [Config reference: services](https://devlanes.run/docs/reference/config/project/services/), every `ready` and `hosts` key
+- [Config files and reload](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/config-and-reload.md), on `devlanes reload`

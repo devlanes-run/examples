@@ -117,8 +117,8 @@ On Windows, `devlanes stop` reports each service as `exit=-1073741510`, Windows'
 
 ## Docs
 
-- [Config reference: startup](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#startup)
-- [CLI reference: devlanes start](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli.md#devlanes-start)
-- [CLI reference: devlanes debug top](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli.md#devlanes-debug-top)
-- [TUI](https://github.com/devlanes-run/devlanes/blob/main/docs/getting-started.md#tui)
-- [Tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
+- [Config reference: startup](https://devlanes.run/docs/reference/config/user/startup/)
+- [CLI reference: devlanes start](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli/start.md)
+- [CLI reference: devlanes debug top](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli/debug.md#devlanes-debug-top)
+- [The TUI](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/tui.md)
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)

@@ -189,9 +189,9 @@ In devlanes 0.11.3, `exec` units do not get `NODE_EXTRA_CA_CERTS`, so the same c
 
 ## Docs
 
-- [Service patterns: agents and CI](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#agents-and-ci)
-- [CLI reference: devlanes with](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli.md#devlanes-with)
-- [Config reference: profiles](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#profiles)
-- [Config reference: tasks](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#tasks)
-- [Ports and environment: devlanes variables](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#devlanes-variables)
+- [Run tests against a lane](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/ci/tests.md)
+- [CLI reference: devlanes with](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli/with.md)
+- [Config reference: profiles](https://devlanes.run/docs/reference/config/project/profiles/)
+- [Config reference: tasks](https://devlanes.run/docs/reference/config/project/tasks/)
+- [Environment variables: variables devlanes sets](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/environment-variables.md#variables-devlanes-sets)
 - [devlanes-run/action](https://github.com/devlanes-run/action)

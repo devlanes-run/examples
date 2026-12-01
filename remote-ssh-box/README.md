@@ -104,7 +104,7 @@ items:
 
 Open the route's `url` in your browser. The page says `This is lane 0 of example-hello-node.`, and https://example-hello-node.localhost/lane answers with the box's port, `25000`.
 
-If an ordinary user cannot bind port 443 on the box, its proxy falls back to 8443 and its URLs read `https://example-hello-node.localhost:8443`. The laptop then listens on 8443 too and the URL opens unchanged ([box proxy on another port](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-setup.md#box-proxy-on-another-port)).
+If an ordinary user cannot bind port 443 on the box, its proxy falls back to 8443 and its URLs read `https://example-hello-node.localhost:8443`. The laptop then listens on 8443 too and the URL opens unchanged ([a box keeps its hostnames and ports](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/remote-mirroring.md#a-box-keeps-its-hostnames-and-ports)).
 
 The pairing code lasts 10 minutes. For a new one, run `ssh acme-box '~/.devlanes/bin/devlanes daemon pair'`, which prints only the code.
 
@@ -129,11 +129,11 @@ Options:
 
 ## Tailscale
 
-A box on your tailnet is an ordinary SSH host to devlanes. Use the `acme-tailnet` block of `ssh_config.example` with the box's full MagicDNS name, then `devlanes remote connect acme-tailnet` as above. With Tailscale SSH, the default `check` rule asks for a browser sign-in that `remote connect` never shows, so use an `accept` rule for the box and account, or run `ssh acme-tailnet true` first and connect within the check period. Mirrored ports travel inside the SSH connection, so the tailnet policy only needs TCP port 22. [Remote boxes over Tailscale](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-tailscale.md) has the policy rules.
+A box on your tailnet is an ordinary SSH host to devlanes. Use the `acme-tailnet` block of `ssh_config.example` with the box's full MagicDNS name, then `devlanes remote connect acme-tailnet` as above. With Tailscale SSH, the default `check` rule asks for a browser sign-in that `remote connect` never shows, so use an `accept` rule for the box and account, or run `ssh acme-tailnet true` first and connect within the check period. Mirrored ports travel inside the SSH connection, so the tailnet policy only needs TCP port 22. [Connect over Tailscale](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/tailscale.md) has the policy rules.
 
 ## Cloudflare Tunnel
 
-Publish the box's `localhost:22` as an SSH application behind Cloudflare Access, then use the `acme-cloudflare` block. Its `ProxyCommand` names `cloudflared` by its full path, since `ssh` runs as a child of the devlanes daemon with the daemon's `PATH`. cloudflared's login URL never reaches `remote connect`, so get the Access token in a terminal first with `ssh acme-cloudflare true`, and again when the session expires. [Remote boxes through Cloudflare](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-cloudflare.md) covers the tunnel, Access and the Cloudflare One Client.
+Publish the box's `localhost:22` as an SSH application behind Cloudflare Access, then use the `acme-cloudflare` block. Its `ProxyCommand` names `cloudflared` by its full path, since `ssh` runs as a child of the devlanes daemon with the daemon's `PATH`. cloudflared's login URL never reaches `remote connect`, so get the Access token in a terminal first with `ssh acme-cloudflare true`, and again when the session expires. [Connect through Cloudflare](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/cloudflare.md) covers the tunnel, Access and the Cloudflare One Client.
 
 ## Limits
 
@@ -141,7 +141,7 @@ Publish the box's `localhost:22` as an SSH application behind Cloudflare Access,
 - TCP only. UDP ports on the box are not mirrored.
 - Run the same release on both machines. `install.sh` installs the latest one, so keep the laptop current with `devlanes update`, and run `devlanes update` on the box when the laptop moves ahead. A different release with the same protocol connects with a warning; a different protocol does not connect.
 - devlanes never installs or updates anything on the box, and the laptop never runs commands there. Start, stop and inspect lanes in an SSH shell on the box.
-- A Windows laptop uses Windows' OpenSSH, which has no ControlMaster, so every reconnect authenticates again. Keep the key in the ssh-agent service ([Windows clients](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-setup.md#windows-clients)).
+- A Windows laptop uses Windows' OpenSSH, which has no ControlMaster, so every reconnect authenticates again. Keep the key in the ssh-agent service ([reach the box over SSH](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/connect.md#reach-the-box-over-ssh)).
 
 ## Try next
 
@@ -167,8 +167,8 @@ Publish the box's `localhost:22` as an SSH application behind Cloudflare Access,
 
 ## Docs
 
-- [Remote setup](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-setup.md)
-- [Remote boxes](https://github.com/devlanes-run/devlanes/blob/main/docs/remote.md)
-- [Remote boxes over Tailscale](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-tailscale.md)
-- [Remote boxes through Cloudflare](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-cloudflare.md)
-- [Security](https://github.com/devlanes-run/devlanes/blob/main/docs/security.md)
+- [Prepare a box](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/prepare-a-box.md)
+- [Connect to a box](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/connect.md)
+- [Connect over Tailscale](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/tailscale.md)
+- [Connect through Cloudflare](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/cloudflare.md)
+- [Security](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/security.md)

@@ -111,7 +111,7 @@ On Windows, add `--ssl-revoke-best-effort` to the `curl` commands.
 
 ## Docs
 
-- [Reading other services](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#reading-other-services)
-- [Programs started by devlanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-started-by-devlanes)
-- [Tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
+- [Expressions: namespaces](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md#namespaces), for reading other services
+- [Environment variables: for each runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/environment-variables.md#for-each-runtime), for the CA variables
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)
 - [DL201 Service not running](https://github.com/devlanes-run/devlanes/blob/main/docs/errors/service-idle.md)

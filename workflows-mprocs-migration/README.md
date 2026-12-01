@@ -105,7 +105,7 @@ On Windows, add `--ssl-revoke-best-effort` to the `curl` commands.
 
 ## Docs
 
-- [Ports and environment: the service's port](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#the-services-port)
-- [Ports and environment: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#lane-data-folder)
-- [Service patterns: tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
-- [Lifecycle](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md)
+- [Ports: a service is handed its port](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/ports.md#a-service-is-handed-its-port)
+- [Files and folders: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/files.md#lane-data-folder)
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)
+- [The daemon: a failed service stays failed](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/daemon.md#a-failed-service-stays-failed)

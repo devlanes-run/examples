@@ -38,4 +38,4 @@ Each item is one command or edit and the result the reader should see.
 
 ## Docs
 
-- [Guide name](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md)
+- [Page title](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/ready-checks.md)

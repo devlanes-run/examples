@@ -96,7 +96,7 @@ The page's `fetch` to the API is cross-origin, so the browser reads the answer o
 
 ## Docs
 
-- [Service patterns: frontend and API](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#frontend-and-api)
-- [Hostnames and HTTPS: a site of its own](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#a-site-of-its-own)
-- [Framework presets: Vite](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#vite)
-- [Ports and environment: reading other services](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#reading-other-services)
+- [Services that find each other](https://github.com/devlanes-run/devlanes/blob/main/docs/learn/connecting-services.md)
+- [Hostnames and HTTPS: each lane is a site of its own](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/hostnames-and-https.md#each-lane-is-a-site-of-its-own)
+- [Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md)
+- [Expressions: namespaces](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md#namespaces), for reading other services

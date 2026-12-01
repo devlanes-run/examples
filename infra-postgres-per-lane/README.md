@@ -117,7 +117,7 @@ services:
 
 ## Docs
 
-- [Infra: per-lane Compose services](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md#per-lane-compose-services)
-- [Infra recipes: Postgres per lane, Redis index per lane](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md#recipes)
-- [Lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#lane-data-folder)
-- [Idle lanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#idle-lanes)
+- [Give each lane its own container](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/container-per-lane.md)
+- [Keep Redis, RabbitMQ, S3 and mail apart per lane](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/datastores.md), for the Redis index of each lane
+- [Files and folders: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/files.md#lane-data-folder)
+- [Throttling and freezing](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/freezing.md)

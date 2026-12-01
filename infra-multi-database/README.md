@@ -112,6 +112,7 @@ infra for example-multi-database@0
 
 ## Docs
 
-- [Infra guide](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md)
-- [Ports and environment: expressions and `lanes.vars`](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#expressions)
-- [Config reference: `infra`](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#infra)
+- [Share one database server between lanes](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/shared-database.md)
+- [Keep Redis, RabbitMQ, S3 and mail apart per lane](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/datastores.md)
+- [Expressions](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md), including `lanes.vars`
+- [Config reference: `infra`](https://devlanes.run/docs/reference/config/project/infra/)

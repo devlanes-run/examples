@@ -94,7 +94,6 @@ The page's "By hostname" card is a plain `fetch` from the gateway to https://cat
 
 ## Docs
 
-- [Framework presets: Wrangler](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#wrangler)
-- [Ports and environment: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#lane-data-folder)
-- [Hostnames and HTTPS: programs that cannot resolve \*.localhost](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-that-cannot-resolve-localhost)
-- [Windows: hostnames](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/windows.md#hostnames)
+- [Run Cloudflare Workers](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/cloudflare-workers.md)
+- [Files and folders: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/files.md#lane-data-folder)
+- [Fix programs that cannot resolve \*.localhost](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/hostnames/resolve-localhost.md)

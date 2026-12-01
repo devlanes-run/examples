@@ -60,7 +60,7 @@ devlanes detects the `python` platform from `pyproject.toml` and gives both serv
 
 ## Docs
 
-- [Languages: Python](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/languages.md#python)
-- [Run and run_script: pyproject.toml](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md#pyprojecttoml)
-- [Programs started by devlanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-started-by-devlanes)
-- [Lifecycle tasks](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#lifecycle-tasks)
+- [Run a service in its runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/runtimes.md)
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md), for `pyproject.toml`
+- [Environment variables: for each runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/environment-variables.md#for-each-runtime), for the CA variables
+- [Run installs, migrations and seeds](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/tasks.md)

@@ -164,8 +164,7 @@ The page's `api` card shows `LOG_LEVEL debug`, `devlanes logs api` shows a `debu
 
 ## Docs
 
-- [Service patterns: several projects in one directory](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#several-projects-in-one-directory)
-- [Ports and environment: local overrides](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#local-overrides)
-- [Ports and environment: extending another project file](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#extending-another-project-file)
-- [Run and run_script: profiles that swap scripts](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md#profiles-that-swap-scripts)
-- [Framework presets: Vite](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#vite)
+- [Run dev servers and a production build side by side](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/dev-and-prod.md), on a second project file that extends the first
+- [Keep personal changes out of Git](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/local-overrides.md)
+- [Run scripts your project already has: if a profile should run another script](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md#if-a-profile-should-run-another-script)
+- [Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md)

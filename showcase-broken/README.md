@@ -310,6 +310,6 @@ When you are done, `devlanes lane clean 0 --yes` removes lane 0. Run it with `1`
 ## Docs
 
 - [Proxy errors](https://github.com/devlanes-run/devlanes/blob/main/docs/errors/README.md)
-- [Lane lifecycle](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md)
-- [Config reference: `ready`](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#services)
-- [Getting started: troubleshooting](https://github.com/devlanes-run/devlanes/blob/main/docs/getting-started.md#troubleshooting)
+- [When a service fails](https://github.com/devlanes-run/devlanes/blob/main/docs/learn/failures.md)
+- [Config reference: `ready`](https://devlanes.run/docs/reference/config/project/services/#services-name-ready)
+- [Troubleshooting](https://github.com/devlanes-run/devlanes/blob/main/docs/troubleshooting.md)

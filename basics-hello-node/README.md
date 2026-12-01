@@ -70,7 +70,7 @@ The page takes its URL from the `X-Forwarded-Host` header the proxy adds, so a r
 
 ## Docs
 
-- [Getting started](https://github.com/devlanes-run/devlanes/blob/main/docs/getting-started.md)
-- [Run and run_script](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md)
-- [Ports and environment](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md)
+- [A service, a port and a hostname](https://github.com/devlanes-run/devlanes/blob/main/docs/learn/first-service.md)
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md)
+- [Ports](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/ports.md)
 - [DL201 Service not running](https://github.com/devlanes-run/devlanes/blob/main/docs/errors/service-idle.md)

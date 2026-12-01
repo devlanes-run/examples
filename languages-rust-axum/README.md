@@ -63,6 +63,6 @@ The first start compiles the dependencies. If `devlanes start` stops waiting bef
 
 ## Docs
 
-- [Languages: Rust](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/languages.md#rust)
-- [Run and run_script: Cargo.toml](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md#cargotoml)
-- [Programs started by devlanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-started-by-devlanes)
+- [Run a service in its runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/runtimes.md)
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md), for `Cargo.toml`
+- [Environment variables: for each runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/environment-variables.md#for-each-runtime), for the CA variables

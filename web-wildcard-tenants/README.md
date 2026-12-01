@@ -117,9 +117,8 @@ On Windows, add `--ssl-revoke-best-effort` to every `curl` command below.
 
 ## Docs
 
-- [Wildcard hostnames](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#wildcard-hostnames)
-- [A site of its own](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#a-site-of-its-own)
-- [Programs that cannot resolve *.localhost](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-that-cannot-resolve-localhost)
-- [Hostnames on Windows](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/windows.md#hostnames)
-- [Run and run_script](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md)
-- [`services.<name>.hosts` in the config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md)
+- [Serve wildcard and tenant subdomains](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/hostnames/wildcards.md)
+- [Hostnames and HTTPS: each lane is a site of its own](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/hostnames-and-https.md#each-lane-is-a-site-of-its-own)
+- [Fix programs that cannot resolve \*.localhost](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/hostnames/resolve-localhost.md)
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md)
+- [`services.<name>.hosts` in the config reference](https://devlanes.run/docs/reference/config/project/services/#services-name-hosts)
