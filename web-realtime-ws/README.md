@@ -85,7 +85,5 @@ On Windows, add `--ssl-revoke-best-effort` to the `curl` commands.
 
 ## Docs
 
-- [WebSockets, SSE and long polling](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#websockets-sse-and-long-polling)
-- [Several ports, several hostnames](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#several-ports-several-hostnames)
-- [Several ports for one service](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#several-ports-for-one-service)
-- [Idle lanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#idle-lanes)
+- [Give a service several ports and hostnames](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/ports-and-hostnames.md), which also covers WebSockets and server-sent events
+- [Throttling and freezing](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/freezing.md)

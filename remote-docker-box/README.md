@@ -85,8 +85,8 @@ items:
 
 ## Docs
 
-- [Remote boxes](https://github.com/devlanes-run/devlanes/blob/main/docs/remote.md)
-- [Boxes reached by a command](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-command.md)
-- [Remote setup](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/remote-setup.md)
-- [Pairing and what crosses the connection](https://github.com/devlanes-run/devlanes/blob/main/docs/security.md)
-- [Config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md)
+- [Connect to a box](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/connect.md)
+- [Connect to a box without SSH](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/connect-by-command.md)
+- [Prepare a box](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/remote/prepare-a-box.md)
+- [Security: pairing decides which machines see a box](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/security.md#pairing-decides-which-machines-see-a-box)
+- [Config reference](https://devlanes.run/docs/reference/config/)

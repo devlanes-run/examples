@@ -138,9 +138,8 @@ worker.1#11 worker.1 finished job 6 in 2000 ms
 
 ## Docs
 
-- [Workers and consumers](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#workers-and-consumers)
-- [Replicas](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#replicas)
-- [Keeping a lane awake](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#keeping-a-lane-awake)
-- [Lifecycle tasks](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#lifecycle-tasks)
-- [Stopping units on Windows](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/windows.md#stopping-units)
-- [Infra setup and teardown](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md#setup-and-teardown)
+- [Run workers and replicas](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/workers.md)
+- [Run many lanes on one machine: keep a lane awake](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/lanes/many-lanes.md#keep-a-lane-awake)
+- [Run installs, migrations and seeds](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/tasks.md)
+- [Windows](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/windows.md), for the stop signals
+- [Keep Redis, RabbitMQ, S3 and mail apart per lane](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/datastores.md), for `infra.teardown`

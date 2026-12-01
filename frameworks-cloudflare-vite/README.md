@@ -118,8 +118,8 @@ The inspect hostname sets `host_header: upstream`. Miniflare's inspector closes 
 
 ## Docs
 
-- [Framework presets: Vite](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#vite)
-- [Framework presets: Wrangler](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#wrangler), for the registry variables
-- [Ports and environment: several ports for one service](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#several-ports-for-one-service)
-- [Ports and environment: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#lane-data-folder)
+- [Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md)
+- [Run Cloudflare Workers](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/cloudflare-workers.md), for the Wrangler dev registry of each lane
+- [Give a service several ports and hostnames](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/ports-and-hostnames.md)
+- [Files and folders: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/files.md#lane-data-folder)
 - [Cloudflare Vite plugin API](https://developers.cloudflare.com/workers/vite-plugin/reference/api/)

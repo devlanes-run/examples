@@ -37,7 +37,7 @@ Open https://example-next-app.localhost. The page says `This is lane 0 of exampl
 
 ## allowedDevOrigins
 
-The [presets guide](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#next) says to set `allowedDevOrigins` when Next warns about cross-origin dev requests. Next 16.4 allows `*.localhost` by default, so the page's own requests pass. A request for a `/_next/static/chunks/` file with `Origin: https://example.invalid` gets a 403, and the log prints `Blocked cross-origin request to Next.js dev resource` with the `allowedDevOrigins` line to add. A lane domain outside `.localhost`, such as one under the resolver strategy's `.test`, needs that line.
+[Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md#if-lane-domains-use-another-top-level-domain) says to list a lane domain outside `localhost` in `allowedDevOrigins`. Next 16.4 allows `*.localhost` by default, so the page's own requests pass. A request for a `/_next/static/chunks/` file with `Origin: https://example.invalid` gets a 403, and the log prints `Blocked cross-origin request to Next.js dev resource` with the `allowedDevOrigins` line to add. A lane domain outside `.localhost`, such as one under the resolver strategy's `.test`, needs that line.
 
 ## Try next
 
@@ -68,7 +68,7 @@ The [presets guide](https://github.com/devlanes-run/devlanes/blob/main/docs/guid
 
 ## Docs
 
-- [Framework presets: Next](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#next)
-- [Programs started by devlanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/https.md#programs-started-by-devlanes)
-- [Reading other services](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#reading-other-services)
-- [run and run_script](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md#packagejson)
+- [Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md)
+- [Environment variables: for each runtime](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/environment-variables.md#for-each-runtime), for the CA variables
+- [Expressions: namespaces](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md#namespaces), for reading other services
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md)

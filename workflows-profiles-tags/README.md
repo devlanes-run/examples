@@ -72,9 +72,9 @@ docs has `autostart: false` and `name: Component docs`, which the TUI and `devla
 
 ## Docs
 
-- [Tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
-- [One lane's frontend against another lane's backend](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#one-lanes-frontend-against-another-lanes-backend)
-- [Services that start on demand](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#services-that-start-on-demand)
-- [Bringing a lane back](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#bringing-a-lane-back)
-- [Lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#lane-data-folder)
-- [Config reference: profiles](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md#profiles)
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)
+- [Point a frontend at another lane's backend](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/lanes/attach-to-another-lane.md)
+- [Start a service only on demand](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/on-demand.md)
+- [Bring lanes back after a reboot](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/lanes/after-a-reboot.md)
+- [Files and folders: lane data folder](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/files.md#lane-data-folder)
+- [Config reference: profiles](https://devlanes.run/docs/reference/config/project/profiles/)

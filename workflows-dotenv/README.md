@@ -87,8 +87,8 @@ To list the keys, `web` reads the same `.env` that devlanes reads, takes only th
 
 ## Docs
 
-- [.env files](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#env-files)
-- [Expressions](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#expressions)
-- [Environment layers](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#layers)
-- [Editing the project file](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#editing-the-project-file)
-- [Config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md)
+- [Read .env values and pin tool versions](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/env-files-and-tools.md)
+- [Expressions](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md)
+- [Environment and expressions](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/environment.md), on the layers of the environment
+- [Config files and reload](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/config-and-reload.md)
+- [Config reference](https://devlanes.run/docs/reference/config/)

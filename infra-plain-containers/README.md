@@ -108,6 +108,7 @@ curl -s http://127.0.0.1:20541/default/.well-known/openid-configuration
 
 ## Docs
 
-- [Infra: plain containers and external ports](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md)
-- [Local overrides](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#local-overrides)
-- [Config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md)
+- [Run containers without Compose](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/plain-containers.md)
+- [Give a server you run yourself a hostname](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/external.md)
+- [Keep personal changes out of Git](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/local-overrides.md)
+- [Config reference](https://devlanes.run/docs/reference/config/)

@@ -159,8 +159,8 @@ The first prints `cleaned example-tui-tour@1: stopped 3 units, teardown database
 
 ## Docs
 
-- [Getting started](https://github.com/devlanes-run/devlanes/blob/main/docs/getting-started.md)
-- [Infra](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md)
-- [Lane lifecycle](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md), including [idle lanes](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#idle-lanes)
-- [Tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
-- [CLI reference: exec, debug freeze, debug thaw](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli.md)
+- [The TUI](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/tui.md)
+- [Give each lane its own container](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/container-per-lane.md)
+- [The daemon](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/daemon.md) and [Throttling and freezing](https://github.com/devlanes-run/devlanes/blob/main/docs/concepts/freezing.md)
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)
+- [CLI reference: exec, debug freeze, debug thaw](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli/README.md)

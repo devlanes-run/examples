@@ -2,7 +2,7 @@
 
 Each top-level folder named `<category>-<name>` (`basics-hello-node`, `infra-multi-database`) is one runnable example and one devlanes project. An example shows a devlanes feature working in a small app built the way a real team would build it, and lets maintainers exercise that feature before a release. People clone this repository on their own machine or on a remote box and run examples from it, so every example works from a fresh clone with only the tools its README lists.
 
-The devlanes docs are the authority on config keys and commands: [config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md), [CLI reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli.md) and the [guides](https://github.com/devlanes-run/devlanes/tree/main/docs/guides). Never invent a key, flag, variable or output line. If an example needs something devlanes does not do, leave it out and add a line to `IDEAS.md`.
+The devlanes docs are the authority on config keys and commands: [config reference](https://devlanes.run/docs/reference/config/), [CLI reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/cli/README.md) and the [guides](https://github.com/devlanes-run/devlanes/tree/main/docs/how-to). Never invent a key, flag, variable or output line. If an example needs something devlanes does not do, leave it out and add a line to `IDEAS.md`.
 
 `basics-hello-node` is the reference implementation of everything below. When in doubt, do what it does.
 

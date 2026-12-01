@@ -70,6 +70,6 @@ ok services  1 of 1 ready
 
 ## Docs
 
-- [Infra](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/infra.md)
-- [Lane lifecycle](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md)
-- [Config reference](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/config.md)
+- [Share one database server between lanes](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/infra/shared-database.md)
+- [Run installs, migrations and seeds](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/tasks.md)
+- [Config reference](https://devlanes.run/docs/reference/config/)

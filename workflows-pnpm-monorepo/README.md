@@ -103,9 +103,9 @@ The value is set when the service starts and is empty while no lane of example-p
 
 ## Docs
 
-- [Service patterns: monorepo with several apps](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#monorepo-with-several-apps)
-- [Lane lifecycle: lifecycle tasks](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/lifecycle.md#lifecycle-tasks)
-- [Run and run_script: package.json](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/run-scripts.md#packagejson)
-- [Service patterns: tags, profiles and templates](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/services.md#tags-profiles-and-templates)
-- [Ports and environment: reading other services](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/ports-and-env.md#reading-other-services)
-- [Framework presets: Vite](https://github.com/devlanes-run/devlanes/blob/main/docs/guides/presets.md#vite)
+- [Split a monorepo into projects](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/monorepo.md)
+- [Run installs, migrations and seeds](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/services/tasks.md)
+- [Run scripts your project already has](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/run-scripts.md), for `package.json`
+- [Share settings and choose which services start](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/templates-and-profiles.md)
+- [Expressions: namespaces](https://github.com/devlanes-run/devlanes/blob/main/docs/reference/expressions.md#namespaces), for reading other services
+- [Run Vite and Next.js](https://github.com/devlanes-run/devlanes/blob/main/docs/how-to/projects/vite-and-next.md)
