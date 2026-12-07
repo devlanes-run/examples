@@ -10,7 +10,7 @@
 
 <p align="center" title="devlanes">
   <a href="https://devlanes.run" target="_blank" rel="noopener noreferrer">
-    <img src="https://devlanes.run/assets/banner.png" alt="devlanes: Sandboxes for your agents. localhost for you." />
+    <img src="https://devlanes.run/assets/banner.png" alt="devlanes: Run your stack anywhere. Open it on localhost." />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
 
 <br />
 
-Small apps that run under [devlanes](https://github.com/devlanes-run/devlanes). Each folder has its own `devlanes.yaml` and is a separate devlanes project named `example-<name>`, so you can start one example or several at once, and every Git worktree of this repository runs its own lane of each. The examples double as a test bed for devlanes itself, locally or on a remote box.
+Small apps that run under [devlanes](https://devlanes.run/). Each folder has its own `devlanes.yaml` and is a separate devlanes project named `example-<name>`, so you can start one example or several at once, and every Git worktree of this repository runs its own lane of each. The examples double as a test bed for devlanes itself, locally or on a remote box.
 
 <br />
 
